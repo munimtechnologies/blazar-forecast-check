@@ -1,0 +1,13 @@
+{
+ "source_of_forecasts": "Penil, Rico, Dominguez, Ajello, Buson, Adhikari 2026, arXiv:2606.15676, Table 3 (phase folding 'PF' and SSA-R 'SSA' columns); periods with uncertainties as given there",
+ "targets": [
+  {"name": "S5 1044+71", "fgl": "4FGL J1048.4+7143", "period_yr": 3.1, "PF": ["2026-04", "2029-05"], "SSA": ["2026-03", "2029-05"], "grade_now": true, "kun": true},
+  {"name": "TXS 0518+211", "fgl": "4FGL J0521.7+2112", "period_yr": 3.1, "PF": ["2026-03", "2028-11"], "SSA": ["2028-08", "2031-03"], "grade_now": true, "kun": false},
+  {"name": "S3 0458-02", "fgl": "4FGL J0501.2-0158", "period_yr": 4.0, "PF": ["2026-10", "2030-09"], "SSA": [], "grade_now": false, "kun": false},
+  {"name": "87GB 164812.2+524023", "fgl": "4FGL J1649.4+5235", "period_yr": 3.2, "PF": ["2026-10", "2030-03"], "SSA": [], "grade_now": false, "kun": false},
+  {"name": "PG 1553+113", "fgl": "4FGL J1555.7+1111", "period_yr": 2.1, "PF": ["2027-06", "2029-07"], "SSA": ["2027-03", "2029-05"], "grade_now": false, "kun": false},
+  {"name": "S4 1144+40", "fgl": "4FGL J1146.9+3958", "period_yr": 3.1, "PF": ["2027-05", "2030-08"], "SSA": ["2027-08", "2030-12"], "grade_now": false, "kun": false},
+  {"name": "OJ 014", "fgl": "4FGL J0811.4+0146", "period_yr": 4.2, "PF": ["2027-09", "2031-09"], "SSA": ["2028-05", "2032-10"], "grade_now": false, "kun": false},
+  {"name": "PKS 0215+015", "fgl": "4FGL J0217.8+0144", "period_yr": 3.3, "PF": ["2029-02", "2032-06"], "SSA": [], "grade_now": false, "kun": false}
+ ]
+}
