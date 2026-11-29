@@ -1,0 +1,21 @@
+===== run-01-python: python -m unittest -v test_blazar
+
+===== run-02-python: python job.py --out-dir /out
+[    0.4s] S5 1044+71 (4FGL J1048.4+7143): 209 detected bins, 12 upper limits, last tag MJD 61328.0
+[    0.4s] S5 1044+71 PF 2026-04 (t_pred 61145): NOT_EVALUABLE
+[    0.4s] S5 1044+71 SSA 2026-03 (t_pred 61114): HIGH_STATE_OFF_TIME
+[    0.4s] S5 1044+71 Kun et al. flare 5 (MJD 60379-61350): PARTIAL
+[    0.8s] TXS 0518+211 (4FGL J0521.7+2112): 221 detected bins, 1 upper limits, last tag MJD 61328.0
+[    0.8s] TXS 0518+211 PF 2026-03 (t_pred 61114): MET
+[    1.2s] S3 0458-02 (4FGL J0501.2-0158): 195 detected bins, 27 upper limits, last tag MJD 61328.0
+[    1.2s] S3 0458-02 PF 2026-10 (t_pred 61328): NOT_EVALUABLE
+[    1.6s] 87GB 164812.2+524023 (4FGL J1649.4+5235): 124 detected bins, 98 upper limits, last tag MJD 61328.0
+[    1.6s] 87GB 164812.2+524023 PF 2026-10 (t_pred 61328): NOT_EVALUABLE
+[    2.1s] PG 1553+113 (4FGL J1555.7+1111): 221 detected bins, 0 upper limits, last tag MJD 61328.0
+[    2.1s] PG 1553+113 SSA 2027-03 (t_pred 61479): NOT_EVALUABLE
+[    2.4s] S4 1144+40 (4FGL J1146.9+3958): 208 detected bins, 14 upper limits, last tag MJD 61328.0
+[    2.4s] S4 1144+40 PF 2027-05 (t_pred 61540): NOT_EVALUABLE
+[    3.1s] OJ 014 (4FGL J0811.4+0146): 202 detected bins, 20 upper limits, last tag MJD 61328.0
+[    3.4s] PKS 0215+015 (4FGL J0217.8+0144): 188 detected bins, 33 upper limits, last tag MJD 61328.0
+[    3.4s] GATES {"G1_S5 1044+71": "PASS", "G2_kun_previous_flares_recovered": "PASS", "G1_TXS 0518+211": "PASS"}
+[    3.4s] OUTCOME S5 1044+71 PF 2026-04 (t_pred 61145): NOT_EVALUABLE | S5 1044+71 SSA 2026-03 (t_pred 61114): HIGH_STATE_OFF_TIME | S5 1044+71 Kun et al. flare 5 (MJD 60379-61350): PARTIAL | TXS 0518+211 PF 2026-03 (t_pred 61114): MET | S3 0458-02 PF 2026-10 (t_pred 61328): NOT_EVALUABLE | 87GB 164812.2+524023 PF 2026-10 (t_pred 61328): NOT_EVALUABLE | PG 1553+113 SSA 2027-03 (t_pred 61479): NOT_EVALUABLE | S4 1144+40 PF 2027-05 (t_pred 61540): NOT_EVALUABLE

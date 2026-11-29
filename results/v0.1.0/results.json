@@ -1,0 +1,632 @@
+{
+ "rules": "PREREGISTRATION.md (2026-11-27)",
+ "train_end_mjd": 61043.0,
+ "targets": [
+  {
+   "name": "S5 1044+71",
+   "fgl": "4FGL J1048.4+7143",
+   "period_yr": 3.1,
+   "n_detected": 209,
+   "n_upper_limits": 12,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2026-04",
+     "t_pred": 61145.0,
+     "penil_rule": {
+      "evaluable": true,
+      "n": 14,
+      "W_days": 226.45500000000004,
+      "tol_days": 226.45500000000004,
+      "t_obs": 61298.00001157408,
+      "flux_obs": 3.46e-07,
+      "dt_days": 153.00001157407678,
+      "compatible": true,
+      "passes_by_construction": true
+     },
+     "oos": {
+      "t_pred": 61145.0,
+      "W_days": 226.45500000000004,
+      "window": [
+       60918.545,
+       61371.455
+      ],
+      "q75_train": 1.8e-07,
+      "n_train": 199,
+      "n_new_in_window": 10,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": false,
+      "outcome": "NOT_EVALUABLE",
+      "why": "window not yet closed",
+      "interim_t_max": 61298.00001157408,
+      "interim_flux_max": 3.46e-07,
+      "interim_over_q75": 1.9222222222222223
+     },
+     "outcome": "NOT_EVALUABLE",
+     "base_rate_q75": {
+      "n_windows": 200,
+      "fraction_hit": 0.55,
+      "width_days": 328.45500000000175
+     }
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2029-05",
+     "t_pred": 62271.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 1,
+     "month": "2026-03",
+     "t_pred": 61114.0,
+     "penil_rule": {
+      "evaluable": true,
+      "n": 15,
+      "W_days": 226.45500000000004,
+      "tol_days": 226.45500000000004,
+      "t_obs": 61298.00001157408,
+      "flux_obs": 3.46e-07,
+      "dt_days": 184.00001157407678,
+      "compatible": true,
+      "passes_by_construction": true
+     },
+     "oos": {
+      "t_pred": 61114.0,
+      "W_days": 226.45500000000004,
+      "window": [
+       60887.545,
+       61340.455
+      ],
+      "q75_train": 1.8e-07,
+      "n_train": 199,
+      "n_new_in_window": 10,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": true,
+      "t_max": 61298.00001157408,
+      "flux_max": 3.46e-07,
+      "dt_days": 184.00001157407678,
+      "over_q75": 1.9222222222222223,
+      "n_new_ge_q75": 2,
+      "outcome": "HIGH_STATE_OFF_TIME"
+     },
+     "outcome": "HIGH_STATE_OFF_TIME",
+     "base_rate_q75": {
+      "n_windows": 201,
+      "fraction_hit": 0.527363184079602,
+      "width_days": 297.45500000000175
+     }
+    },
+    {
+     "method": "SSA",
+     "index": 2,
+     "month": "2029-05",
+     "t_pred": 62271.0,
+     "outcome": "FUTURE"
+    }
+   ],
+   "kun": {
+    "previous_peaks": [
+     {
+      "k": 1,
+      "n": 19,
+      "t_peak": 56648.00001157408,
+      "flux_peak": 5.7e-07
+     },
+     {
+      "k": 2,
+      "n": 15,
+      "t_peak": 57758.00001157408,
+      "flux_peak": 6.94e-07
+     },
+     {
+      "k": 3,
+      "n": 13,
+      "t_peak": 58748.00001157408,
+      "flux_peak": 8.03e-07
+     },
+     {
+      "k": 4,
+      "n": 25,
+      "t_peak": 60038.00001157408,
+      "flux_peak": 4.58e-07
+     }
+    ],
+    "q_major": 4.58e-07,
+    "window": [
+     60379.0,
+     61350.0
+    ],
+    "n_in_window": 29,
+    "last_bin_mjd": 61328.00001157408,
+    "t_max": 61298.00001157408,
+    "flux_max": 3.46e-07,
+    "over_q_major": 0.7554585152838428,
+    "n_ge_q_major": 0,
+    "outcome": "PARTIAL",
+    "base_rate_q_major": {
+     "n_windows": 179,
+     "fraction_hit": 0.7988826815642458,
+     "width_days": 971.0
+    }
+   }
+  },
+  {
+   "name": "TXS 0518+211",
+   "fgl": "4FGL J0521.7+2112",
+   "period_yr": 3.1,
+   "n_detected": 221,
+   "n_upper_limits": 1,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2026-03",
+     "t_pred": 61114.0,
+     "penil_rule": {
+      "evaluable": true,
+      "n": 15,
+      "W_days": 226.45500000000004,
+      "tol_days": 226.45500000000004,
+      "t_obs": 61208.00001157408,
+      "flux_obs": 4.87e-07,
+      "dt_days": 94.00001157407678,
+      "compatible": true,
+      "passes_by_construction": true
+     },
+     "oos": {
+      "t_pred": 61114.0,
+      "W_days": 226.45500000000004,
+      "window": [
+       60887.545,
+       61340.455
+      ],
+      "q75_train": 9.3e-08,
+      "n_train": 211,
+      "n_new_in_window": 10,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": true,
+      "t_max": 61208.00001157408,
+      "flux_max": 4.87e-07,
+      "dt_days": 94.00001157407678,
+      "over_q75": 5.236559139784946,
+      "n_new_ge_q75": 9,
+      "outcome": "MET"
+     },
+     "outcome": "MET",
+     "base_rate_q75": {
+      "n_windows": 202,
+      "fraction_hit": 0.8168316831683168,
+      "width_days": 297.45500000000175
+     }
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2028-11",
+     "t_pred": 62090.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 1,
+     "month": "2028-08",
+     "t_pred": 61998.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 2,
+     "month": "2031-03",
+     "t_pred": 62940.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  },
+  {
+   "name": "S3 0458-02",
+   "fgl": "4FGL J0501.2-0158",
+   "period_yr": 4.0,
+   "n_detected": 195,
+   "n_upper_limits": 27,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2026-10",
+     "t_pred": 61328.0,
+     "penil_rule": {
+      "evaluable": true,
+      "n": 10,
+      "W_days": 292.2,
+      "tol_days": 292.2,
+      "t_obs": 61148.00001157408,
+      "flux_obs": 5.43e-07,
+      "dt_days": -179.99998842592322,
+      "compatible": true,
+      "passes_by_construction": true
+     },
+     "oos": {
+      "t_pred": 61328.0,
+      "W_days": 292.2,
+      "window": [
+       61035.8,
+       61620.2
+      ],
+      "q75_train": 1.52e-07,
+      "n_train": 185,
+      "n_new_in_window": 10,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": false,
+      "outcome": "NOT_EVALUABLE",
+      "why": "window not yet closed",
+      "interim_t_max": 61148.00001157408,
+      "interim_flux_max": 5.43e-07,
+      "interim_over_q75": 3.5723684210526314
+     },
+     "outcome": "NOT_EVALUABLE",
+     "base_rate_q75": {
+      "n_windows": 193,
+      "fraction_hit": 0.9637305699481865,
+      "width_days": 577.1999999999971
+     }
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2030-09",
+     "t_pred": 62759.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  },
+  {
+   "name": "87GB 164812.2+524023",
+   "fgl": "4FGL J1649.4+5235",
+   "period_yr": 3.2,
+   "n_detected": 124,
+   "n_upper_limits": 98,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2026-10",
+     "t_pred": 61328.0,
+     "penil_rule": {
+      "evaluable": true,
+      "n": 8,
+      "W_days": 233.76,
+      "tol_days": 233.76,
+      "t_obs": 61208.00001157408,
+      "flux_obs": 5.75e-08,
+      "dt_days": -119.99998842592322,
+      "compatible": true,
+      "passes_by_construction": true
+     },
+     "oos": {
+      "t_pred": 61328.0,
+      "W_days": 233.76,
+      "window": [
+       61094.24,
+       61561.76
+      ],
+      "q75_train": 2.06e-08,
+      "n_train": 114,
+      "n_new_in_window": 8,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": false,
+      "outcome": "NOT_EVALUABLE",
+      "why": "window not yet closed",
+      "interim_t_max": 61208.00001157408,
+      "interim_flux_max": 5.75e-08,
+      "interim_over_q75": 2.79126213592233
+     },
+     "outcome": "NOT_EVALUABLE",
+     "base_rate_q75": {
+      "n_windows": 196,
+      "fraction_hit": 0.5969387755102041,
+      "width_days": 467.5200000000041
+     }
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2030-03",
+     "t_pred": 62575.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  },
+  {
+   "name": "PG 1553+113",
+   "fgl": "4FGL J1555.7+1111",
+   "period_yr": 2.1,
+   "n_detected": 221,
+   "n_upper_limits": 0,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2027-06",
+     "t_pred": 61571.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2029-07",
+     "t_pred": 62332.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 1,
+     "month": "2027-03",
+     "t_pred": 61479.0,
+     "penil_rule": {
+      "evaluable": false,
+      "n": 1,
+      "W_days": 153.405,
+      "tol_days": 153.405
+     },
+     "oos": {
+      "t_pred": 61479.0,
+      "W_days": 153.405,
+      "window": [
+       61325.595,
+       61632.405
+      ],
+      "q75_train": 6.87e-08,
+      "n_train": 211,
+      "n_new_in_window": 1,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": false,
+      "outcome": "NOT_EVALUABLE",
+      "why": "window not yet closed",
+      "interim_t_max": 61328.00001157408,
+      "interim_flux_max": 4.22e-08,
+      "interim_over_q75": 0.6142649199417759
+     },
+     "outcome": "NOT_EVALUABLE",
+     "base_rate_q75": {
+      "n_windows": 202,
+      "fraction_hit": 0.7029702970297029,
+      "width_days": 306.8099999999977
+     }
+    },
+    {
+     "method": "SSA",
+     "index": 2,
+     "month": "2029-05",
+     "t_pred": 62271.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  },
+  {
+   "name": "S4 1144+40",
+   "fgl": "4FGL J1146.9+3958",
+   "period_yr": 3.1,
+   "n_detected": 208,
+   "n_upper_limits": 14,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2027-05",
+     "t_pred": 61540.0,
+     "penil_rule": {
+      "evaluable": false,
+      "n": 1,
+      "W_days": 226.45500000000004,
+      "tol_days": 226.45500000000004
+     },
+     "oos": {
+      "t_pred": 61540.0,
+      "W_days": 226.45500000000004,
+      "window": [
+       61313.545,
+       61766.455
+      ],
+      "q75_train": 1.16e-07,
+      "n_train": 198,
+      "n_new_in_window": 1,
+      "last_bin_mjd": 61328.00001157408,
+      "window_closed": false,
+      "outcome": "NOT_EVALUABLE",
+      "why": "window not yet closed",
+      "interim_t_max": 61328.00001157408,
+      "interim_flux_max": 4.41e-07,
+      "interim_over_q75": 3.8017241379310343
+     },
+     "outcome": "NOT_EVALUABLE",
+     "base_rate_q75": {
+      "n_windows": 196,
+      "fraction_hit": 0.7755102040816326,
+      "width_days": 452.9100000000035
+     }
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2030-08",
+     "t_pred": 62728.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 1,
+     "month": "2027-08",
+     "t_pred": 61632.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 2,
+     "month": "2030-12",
+     "t_pred": 62850.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  },
+  {
+   "name": "OJ 014",
+   "fgl": "4FGL J0811.4+0146",
+   "period_yr": 4.2,
+   "n_detected": 202,
+   "n_upper_limits": 20,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2027-09",
+     "t_pred": 61663.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2031-09",
+     "t_pred": 63124.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 1,
+     "month": "2028-05",
+     "t_pred": 61906.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "SSA",
+     "index": 2,
+     "month": "2032-10",
+     "t_pred": 63520.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  },
+  {
+   "name": "PKS 0215+015",
+   "fgl": "4FGL J0217.8+0144",
+   "period_yr": 3.3,
+   "n_detected": 188,
+   "n_upper_limits": 33,
+   "last_tag_mjd": 61328.00001157408,
+   "forecasts": [
+    {
+     "method": "PF",
+     "index": 1,
+     "month": "2029-02",
+     "t_pred": 62182.0,
+     "outcome": "FUTURE"
+    },
+    {
+     "method": "PF",
+     "index": 2,
+     "month": "2032-06",
+     "t_pred": 63398.0,
+     "outcome": "FUTURE"
+    }
+   ]
+  }
+ ],
+ "fetch_log": [
+  {
+   "fgl": "4FGL J1048.4+7143",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J1048.4p7143_monthly.json",
+   "n_detected": 209,
+   "n_upper_limits": 12,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J0521.7+2112",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J0521.7p2112_monthly.json",
+   "n_detected": 221,
+   "n_upper_limits": 1,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J0501.2-0158",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J0501.2-0158_monthly.json",
+   "n_detected": 195,
+   "n_upper_limits": 27,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J1649.4+5235",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J1649.4p5235_monthly.json",
+   "n_detected": 124,
+   "n_upper_limits": 98,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J1555.7+1111",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J1555.7p1111_monthly.json",
+   "n_detected": 221,
+   "n_upper_limits": 0,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J1146.9+3958",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J1146.9p3958_monthly.json",
+   "n_detected": 208,
+   "n_upper_limits": 14,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J0811.4+0146",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J0811.4p0146_monthly.json",
+   "n_detected": 202,
+   "n_upper_limits": 20,
+   "last_tag_mjd": 61328.00001157408
+  },
+  {
+   "fgl": "4FGL J0217.8+0144",
+   "ok": true,
+   "how": "downloaded",
+   "file": "4FGL_J0217.8p0144_monthly.json",
+   "n_detected": 188,
+   "n_upper_limits": 33,
+   "last_tag_mjd": 61328.00001157408
+  }
+ ],
+ "gates": {
+  "G1_S5 1044+71": "PASS",
+  "G2_kun_previous_flares_recovered": "PASS",
+  "G1_TXS 0518+211": "PASS"
+ },
+ "outcome_lines": [
+  "S5 1044+71 PF 2026-04 (t_pred 61145): NOT_EVALUABLE",
+  "S5 1044+71 SSA 2026-03 (t_pred 61114): HIGH_STATE_OFF_TIME",
+  "S5 1044+71 Kun et al. flare 5 (MJD 60379-61350): PARTIAL",
+  "TXS 0518+211 PF 2026-03 (t_pred 61114): MET",
+  "S3 0458-02 PF 2026-10 (t_pred 61328): NOT_EVALUABLE",
+  "87GB 164812.2+524023 PF 2026-10 (t_pred 61328): NOT_EVALUABLE",
+  "PG 1553+113 SSA 2027-03 (t_pred 61479): NOT_EVALUABLE",
+  "S4 1144+40 PF 2027-05 (t_pred 61540): NOT_EVALUABLE"
+ ]
+}
