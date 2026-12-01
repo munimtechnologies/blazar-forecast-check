@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A black hole binary candidate's predicted fifth flare came late and weak"
+abstract: "A pre-registered test of Kun et al.'s forecast for the blazar S5 1044+71 finds that its 2026 gamma-ray high state reached only three quarters of the weakest earlier major flare, months after a three-year clock. A second forecast, for TXS 0518+211, was met by that source's brightest month in 18 years of Fermi data. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/blazar-forecast-check"
+url: "https://www.munimtech.com/research/s5-1044-71-fifth-flare-came-late-and-weak"
+keywords:
+  - "Forecast"
+  - "Pre-registered"
+  - "Space"
+references:
+  - type: article
+    title: "A black hole binary candidate's predicted fifth flare came late and weak"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/s5-1044-71-fifth-flare-came-late-and-weak"
